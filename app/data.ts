@@ -65,7 +65,7 @@ export const PROJECTS: Project[] = [
 
     mediaType: 'image',
 
-    link: 'https://github.com/yourgithub/project1',
+    link: 'https://github.com/carlosglopezjr/neuroseg-visiontransformer',
 
     image:'/ModelPrediction.jpg',
 
@@ -88,7 +88,7 @@ export const PROJECTS: Project[] = [
       mediaType: 'image',
 
     overview:
-      'Developed a stochastic simulation of E. coli chemotaxis using gradient sensing, probabilistic tumbling, and 2D Gaussian concentration fields to model bacterial navigation behavior.',
+      'This project simulates E. coli chemotaxis by modeling how bacteria alternate between stochastic tumbling and directed movement in response to chemical concentration gradients. The simulation supports multiple concentration-field distributions, tracks bacterial trajectories over time, and visualizes how individual cells and populations move relative to a food source. Built with Python, NumPy, SciPy, and Matplotlib, the project demonstrates stochastic modeling, scientific computing, numerical methods, and data visualization.',
 
     tools: [
       'Python',
@@ -98,19 +98,46 @@ export const PROJECTS: Project[] = [
       'Modeling',
     ],
 
-    link: 'https://github.com/yourgithub/project2',
+    link: 'https://github.com/carlosglopezjr/ecolichemotaxis-sim',
 
     image: '/animated_GMM.gif',
 
     gallery:[
-      '/image1.jpg',
-      '/image2.jpg',
-      '/image3.jpg',
     ],
 
 
     id: 'project2',
   },
+
+  {
+    name: 'Banking System',
+
+    description:
+      'banking system that supports account management, deposits, transfers, withdrawals, cashback payments, account merging, transaction history, and historical balance lookups.',
+
+      mediaType: 'image',
+
+    overview:
+      'A python implementation of a banking system that supports account management, deposits, transfers, withdrawals, cashback payments, account merging, transaction history, and historical balance lookups. The system tracks account balances and outgoing spending while also supporting scheduled transactions such as cashback refunds.',
+
+    tools: [
+      'Python',
+      'Object Oriented Programming',
+      'Priority queues/heaps',
+      'Custom object comparison',
+      'State Management',
+    ],
+
+    link: 'https://github.com/carlosglopezjr/bankingsystem',
+
+    image: '/bankingsystem.jpeg',
+
+    gallery:[
+    ],
+
+
+    id: 'project3',
+  }
 ]
 
 export const WORK_EXPERIENCE: WorkExperience[] = [
@@ -162,7 +189,7 @@ export const BLOG_POSTS: BlogPost[] = [
 export const SOCIAL_LINKS: SocialLink[] = [
   {
     label: 'Github',
-    link: 'https://github.com/ibelick',
+    link: 'https://github.com/carlosglopezjr',
   },
   {
     label: 'LinkedIn',
