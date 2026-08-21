@@ -13,15 +13,28 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://nim-fawn.vercel.app/'),
+  metadataBase: new URL('https://www.cglopez.com'),
+
   alternates: {
-    canonical: '/'
+    canonical: '/',
   },
+
   title: {
-    default: 'Nim - Personal website template',
-    template: '%s | Nim'
+    default: 'Carlos Lopez | Software Engineering & Computational Biology',
+    template: '%s | Carlos Lopez',
   },
-  description:  'Nim is a free and open-source personal website template built with Next.js 15, React 19 and Motion-Primitives.',
+
+  description:
+    'UC Berkeley Molecular Science and Software Engineering graduate student with experience in biotech, machine learning, software engineering, and computational biology.',
+
+  openGraph: {
+    title: 'Carlos Lopez | Software Engineering & Computational Biology',
+    description:
+      'UC Berkeley graduate student building software, machine learning, and computational biology projects.',
+    url: 'https://www.cglopez.com',
+    siteName: 'Carlos Lopez',
+    type: 'website',
+  },
 };
 
 const geist = Geist({
