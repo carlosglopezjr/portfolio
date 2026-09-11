@@ -405,6 +405,44 @@ export default function Personal() {
     variants={VARIANTS_SECTION}
     transition={{ duration: 4.6, ease: 'easeOut', delay: 0.2 }}
   >
+
+  <motion.section
+    className="mb-16"
+    variants={VARIANTS_SECTION}
+    transition={TRANSITION_SECTION}
+  >
+    <motion.h3
+      className="mb-5 text-lg font-medium"
+      variants={VARIANTS_SECTION}
+      transition={{ duration: 0.6, ease: 'easeOut' }}
+    >
+      DSA Practice
+    </motion.h3>
+
+    <motion.div
+      variants={VARIANTS_SECTION}
+      transition={{ duration: 0.6, ease: 'easeOut' }}
+    >
+      <a
+        href="https://leetcode.com/u/carlos_lopez/"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block"
+      >
+        <img
+          src="https://leetcard.jacoblin.cool/carlos_lopez?ext=heatmap&theme=light,dark"
+          alt="Carlos Lopez LeetCode statistics"
+          className="mx-auto w-full max-w-[520px] rounded-xl transition-transform duration-200 hover:scale-[1.01]"
+        />
+      </a>
+
+      <p className="mx-auto w-full max-w-[520px] text-sm text-zinc-500 dark:text-zinc-400">
+        Practicing data structures and algorithms with a focus on interview
+        preparation and consistent problem solving. You can follow my journey by checking out this live heatmap.
+      </p>
+    </motion.div>
+  </motion.section>
+
     Work Experience
   </motion.h3>
 
