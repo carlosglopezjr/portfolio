@@ -197,4 +197,4 @@ export const SOCIAL_LINKS: SocialLink[] = [
   },
 ]
 
-export const EMAIL = 'cglopezjr@berkeley.edu'
+export const EMAIL = 'cglopez@berkeley.edu'

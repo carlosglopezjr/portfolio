@@ -5,7 +5,6 @@ import { Header } from './header'
 import { Footer } from './footer'
 import { ThemeProvider } from 'next-themes'
 import { ParticleBackground } from './particle-background'
-import { Analytics } from "@vercel/analytics/next"
 
 export const viewport: Viewport = {
   width: 'device-width',
@@ -21,17 +20,17 @@ export const metadata: Metadata = {
   },
 
   title: {
-    default: 'Carlos Lopez | Software Engineering & Computational Biology',
+    default: 'Carlos Lopez | Molecular Science & Software Engineering',
     template: '%s | Carlos Lopez',
   },
 
   description:
-    'UC Berkeley Molecular Science and Software Engineering graduate student with experience in biotech, machine learning, software engineering, and computational biology.',
+    'UC Berkeley Molecular Science and Software Engineering graduate student with experience in biotech, machine learning and software engineering.',
 
   openGraph: {
-    title: 'Carlos Lopez | Software Engineering & Computational Biology',
+    title: 'Carlos Lopez | Molecular Science & Software Engineering',
     description:
-      'UC Berkeley graduate student building software, machine learning, and computational biology projects.',
+      'UC Berkeley graduate student building software engineering and machine learning projects in the molecular sciences.',
     url: 'https://www.cglopez.com',
     siteName: 'Carlos Lopez',
     type: 'website',
