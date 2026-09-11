@@ -21,17 +21,17 @@ export const metadata: Metadata = {
   },
 
   title: {
-    default: 'Carlos Lopez | Molecular Science & Software Engineering',
+    default: 'Carlos Lopez | Software Engineering & Computational Biology',
     template: '%s | Carlos Lopez',
   },
 
   description:
-    'UC Berkeley Molecular Science and Software Engineering graduate student with experience in biotech, machine learning and software engineering.',
+    'UC Berkeley Molecular Science and Software Engineering graduate student with experience in biotech, machine learning, software engineering, and computational biology.',
 
   openGraph: {
-    title: 'Carlos Lopez | Molecular Science & Software Engineering',
+    title: 'Carlos Lopez | Software Engineering & Computational Biology',
     description:
-      'UC Berkeley graduate student building software engineering and machine learning projects in the molecular sciences.',
+      'UC Berkeley graduate student building software, machine learning, and computational biology projects.',
     url: 'https://www.cglopez.com',
     siteName: 'Carlos Lopez',
     type: 'website',
