@@ -426,13 +426,13 @@ export default function Personal() {
       transition={{ duration: 0.6, ease: 'easeOut' }}
     >
       <a
-        href="https://leetcode.com/u/carlos_lopez/"
+        href="https://leetcode.com/u/carloslopez_/"
         target="_blank"
         rel="noopener noreferrer"
         className="block"
       >
         <img
-          src="https://leetcard.jacoblin.cool/carlos_lopez?ext=heatmap&theme=light,dark"
+          src="https://leetcard.jacoblin.cool/carloslopez_?ext=heatmap&theme=light,dark"
           alt="Carlos Lopez LeetCode statistics"
           className="mx-auto w-full max-w-[520px] rounded-xl transition-transform duration-200 hover:scale-[1.01]"
         />
