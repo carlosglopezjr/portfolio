@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     'UC Berkeley Software Engineering and Molecular Science graduate student with experience in biotech, machine learning and software engineering.',
 
   openGraph: {
-  title: 'Carlos Lopez | Molecular Science & Software Engineering',
+  title: 'Carlos Lopez | Software Engineering & Molecular Science',
   description:
     'UC Berkeley graduate student building software engineering and machine learning projects in the molecular sciences.',
   url: 'https://www.cglopez.com',
