@@ -123,7 +123,7 @@ function MagneticSocialLink({
   )
 }
 
-const INTRO_TEXT = `Hi, my name is Carlos, a Molecular Science and Software Engineering graduate student at UC Berkeley.
+const INTRO_TEXT = `Hi, my name is Carlos, a Software Engineering and Molecular Science graduate student at UC Berkeley.
 I have over five years of wet lab experience in biotech, working on projects spanning bioproduction and drug discovery, \
 including industrial and therapeutic applications worth millions. That experience pushed me toward computational problem-solving, \
 and I’m now building deeper fluency across machine learning, data science, and software engineering, with a growing focus on backend \ 

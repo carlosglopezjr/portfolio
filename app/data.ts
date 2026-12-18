@@ -80,6 +80,37 @@ export const PROJECTS: Project[] = [
   },
 
   {
+  name: 'Molecular Geometry Optimization with MMFF94',
+
+  description:
+    'Developed a C++ molecular geometry optimization engine using numerical gradients and energy minimization algorithms.',
+
+  mediaType: 'image',
+
+  overview:
+    'This project explores molecular geometry optimization by developing a custom C++ implementation of the MMFF94 molecular force field. Molecular forces are computed numerically using central finite differences to guide atomic coordinates toward lower-energy configurations. Two optimization strategies were implemented and evaluated: steepest descent with adaptive step sizing and steepest descent with golden-section line search. The project investigates trade-offs between energy reduction, convergence, and computational cost, while benchmarking potential energy calculations against RDKit across 100 molecular structures and additional perturbed geometries. The software was containerized to support reproducibility and portability.',
+
+  tools: [
+    'C++',
+    'Python',
+    'Armadillo',
+    'RDKit',
+    'Numerical Optimization',
+    'Scientific Computing',
+    'Containerization',
+  ],
+
+  link: 'https://github.com/carlosglopezjr/mmff94-optimizer',
+
+  image: '/mmff94_landscape.png',
+
+  gallery: [
+  ],
+
+  id: 'project3',
+},
+
+  {
     name: 'E. coli Chemotaxis Simulation',
 
     description:
