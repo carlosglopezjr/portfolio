@@ -107,8 +107,38 @@ export const PROJECTS: Project[] = [
   gallery: [
   ],
 
-  id: 'project3',
-},
+  id: 'project2',
+  },
+
+  {
+    name: 'Machine Learning for Drug Discovery',
+
+    description:
+      'Developed a web application for predicting small-molecule bioactivity against therapeutic protein targets using machine learning.',
+
+    mediaType: 'image',
+
+    overview:
+      'This project applies quantitative structure-activity relationship (QSAR) modeling to predict the biological activity of small molecules against therapeutic protein targets, including mTOR. The application integrates molecular feature extraction, random forest regression, and an interactive web interface, allowing users to submit molecular compounds and obtain predicted bioactivity values. The project demonstrates the integration of machine learning, cheminformatics, and web development into an accessible computational drug discovery tool.',
+
+    tools: [
+      'Python',
+      'Machine Learning',
+      'Cheminformatics',
+      'QSAR Modeling',
+      'Random Forest',
+      'Web Development',
+      'Heroku',
+    ],
+
+    link: 'https://computational-drug-app-29c18efaa596.herokuapp.com/',
+
+    image: '/drug_discovery.png',
+
+    gallery: [],
+
+    id: 'project3',
+  },
 
   {
     name: 'E. coli Chemotaxis Simulation',
@@ -137,7 +167,7 @@ export const PROJECTS: Project[] = [
     ],
 
 
-    id: 'project2',
+    id: 'project3',
   },
 
   {
@@ -167,7 +197,7 @@ export const PROJECTS: Project[] = [
     ],
 
 
-    id: 'project3',
+    id: 'project4',
   }
 ]
 
