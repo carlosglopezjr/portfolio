@@ -28,13 +28,22 @@ export const metadata: Metadata = {
     'UC Berkeley Software Engineering and Molecular Science graduate student with experience in biotech, machine learning and software engineering.',
 
   openGraph: {
-    title: 'Carlos Lopez | Molecular Science & Software Engineering',
-    description:
-      'UC Berkeley graduate student building software engineering and machine learning projects in the molecular sciences.',
-    url: 'https://www.cglopez.com',
-    siteName: 'Carlos Lopez',
-    type: 'website',
-  },
+  title: 'Carlos Lopez | Molecular Science & Software Engineering',
+  description:
+    'UC Berkeley graduate student building software engineering and machine learning projects in the molecular sciences.',
+  url: 'https://www.cglopez.com',
+  siteName: 'Carlos Lopez',
+  type: 'website',
+
+  images: [
+    {
+      url: '/mmff94_landscape.png',
+      width: 1200,
+      height: 630,
+      alt: 'Carlos Lopez | Personal Portfolio',
+    },
+  ],
+},
 };
 
 const geist = Geist({

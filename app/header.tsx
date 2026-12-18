@@ -43,7 +43,7 @@ export function Header() {
           </h1>
 
           <p className="text-zinc-600 dark:text-zinc-400">
-            Molecular Science and Software Engineering Graduate Student
+            Software Engineering and Molecular Science Graduate Student
           </p>
 
           <p className="text-zinc-600 dark:text-zinc-400">

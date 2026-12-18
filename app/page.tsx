@@ -123,13 +123,10 @@ function MagneticSocialLink({
   )
 }
 
-const INTRO_TEXT = `Hi, my name is Carlos, a Software Engineering and Molecular Science graduate student at UC Berkeley.
-I have over five years of wet lab experience in biotech, working on projects spanning bioproduction and drug discovery, \
+const INTRO_TEXT = `Hi, my name is Carlos, a Software Engineering and Molecular Science graduate student at UC Berkeley. I have over five years of wet lab experience in biotech, working on projects spanning bioproduction and drug discovery, \
 including industrial and therapeutic applications worth millions. That experience pushed me toward computational problem-solving, \
-and I’m now building deeper fluency across machine learning, data science, and software engineering, with a growing focus on backend \ 
-and systems-oriented development. I’m particularly interested in data-intensive and computationally complex environments where I can \
-sharpen my engineering skills, tackle challenging technical problems, and build robust software systems. Below are a few projects where \ 
-I’ve put those skills to work.`
+and I’m now building deeper fluency across machine learning, data science, and software engineering, with a growing focus on backend and systems-oriented development. I’m particularly interested in data-intensive and computationally complex environments where I can \
+sharpen my engineering skills, tackle challenging technical problems, and build robust software systems. Below are a few projects where I’ve put those skills to work.`
 
 function TypewriterText({
   text,
